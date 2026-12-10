@@ -196,6 +196,11 @@ demo:
     img: uploads/necktural.png
 
 preprint:
+  - name: "GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering"
+    venue: "arXiv Preprint"
+    author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Ashee B. Bansaal, Mayank Goel, Justin Chan
+    pdf: https://arxiv.org/abs/2612.14510
+    img: uploads/gazemem.png
   - name: "GlintMarkers: Spatial Perception on XR Eyewear using Corneal Reflections"
     venue: "arXiv Preprint"
     author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Vimal Mollyn, Chris Harrison, Justin Chan, Mayank Goel</i>
