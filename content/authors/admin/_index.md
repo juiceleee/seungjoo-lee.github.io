@@ -201,7 +201,7 @@ preprint:
     author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Ashee B. Bansaal, Mayank Goel, Justin Chan
     pdf: https://arxiv.org/abs/2612.14510
     img: uploads/gazemem.png
-  - name: "GlintMarkers: Spatial Perception on XR Eyewear using Corneal Reflections"
+  - name: "GlintMarkers: Gaze-Anchored Spatial Perception Using Corneal Reflections"
     venue: "arXiv Preprint"
     author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Vimal Mollyn, Chris Harrison, Justin Chan, Mayank Goel</i>
     pdf: https://arxiv.org/abs/2604.12949
