@@ -20,7 +20,7 @@ superuser: true
 # role_bs: Bachelor's degree @
 
 
-role: "PhD Student @ Carnegie Mellon University <br> Prev: Research Intern @ Microsoft Research"
+role: "PhD Student @ Carnegie Mellon University"
 
 # Organizations/Affiliations to show in About widget
 organizations_bs:
@@ -35,7 +35,7 @@ organizations:
 bio: Seungjoo Lee
 
 # Interests to show in About widget
-interests: "Machine Learning for Healthcare, Mobile Sensing"
+interests: "Machine Learning for Healthcare, Wearable & Mobile Sensing, Egocentric Vision, Human-Computer Interaction"
 
 # Education to show in About widget
 # education:
@@ -126,13 +126,17 @@ social:
 
 
 news:
+  - exp: '📄 New preprint on arXiv: <a href="https://arxiv.org/abs/2612.14510">GazeMem</a>'
+    date: Dec 2026 |
   - exp: ✈️ Participating ICLR 2026 @ Rio de Janeiro 🇧🇷
+    date: Apr 2026 |
+  - exp: '📄 New preprint on arXiv: <a href="https://arxiv.org/abs/2604.12949">GlintMarkers</a>'
     date: Apr 2026 |
   - exp: 🎉 Paper accepted at ICLR 2026
     date: Jan 2026 |
   - exp: 🏅 Recognized as a Top Reviewer at NeurIPS 2025 (top 8.02% of 24,429 reviewers)
     date: Oct 2025 |
-  - exp: 🎓 Starting my PhD at Cargenie Mellon University
+  - exp: 🎓 Starting my PhD at Carnegie Mellon University
     date: Aug 2025 |
   - exp: ✈️ Participating NeurIPS 2024 @ Vancouver 🇨🇦
     date: Dec 2024 |
@@ -151,7 +155,7 @@ news:
   - exp: 🏅 Honorable Mention Award at ACM CHI 2022
     date: Mar 2022 |
   - exp: 🎉 Paper accepted at ACM CHI 2022
-    date: Nov 2022 |
+    date: Nov 2021 |
 
 
 paper:
@@ -291,14 +295,10 @@ honor:
     exp: Awarded for exemplary service during military duty, serving as a role model for others
     org: "U.S. Army"
     date: "Jul 2021"
-  - name: "Dean's List"
+  - name: "Dean's List (2 semesters)"
     exp: Awarded to <font color="#4765b6"><b>top 3% among 2,900+ students</b></font> in College of Engineering
     org: "KAIST"
-    date: "Fall 2019"
-  - name: "Dean's List"
-    exp: Awarded to <font color="#4765b6"><b>top 3% among 2,900+ students</b></font> in College of Engineering
-    org: "KAIST"
-    date: "Spring 2019"
+    date: "Spring 2019, Fall 2019"
   - name: "National excellence scholarship"
     exp: National scholarship to students who showed excellence
     org: "Korea Student Aid Foundation"
@@ -314,7 +314,7 @@ miscellaneous:
 highlight_name: true
 ---
 
-I am a PhD student in the <a href="https://www.cs.cmu.edu/">School of Computer Science</a> at CMU, advised by Prof. <a href="https://hcii.cmu.edu/people/mayank-goel">Mayank Goel</a> and Prof. <a href="https://www.cs.cmu.edu/~justinc3/">Justin Chan</a>. My research focuses on machine learning for healthcare and mobile sensing. I am passionate about building learning systems designed for real-world deployment to improve individual lives.
+I am a PhD student in the <a href="https://www.cs.cmu.edu/">School of Computer Science</a> at CMU, advised by Prof. <a href="https://hcii.cmu.edu/people/mayank-goel">Mayank Goel</a> and Prof. <a href="https://www.cs.cmu.edu/~justinc3/">Justin Chan</a>. My research focuses on machine learning for healthcare, wearable and mobile sensing, and egocentric vision. I am passionate about building learning systems designed for real-world deployment to improve individual lives.
 {style="text-align: justify;"}
 
 <!-- Previously, I worked as a Research Intern at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research</a>, mentored by <a href="https://www.cs.utexas.edu/~lili/">Lili Qiu</a>. Prior to joining CMU, I was a member of the <a href="https://nmsl.kaist.ac.kr/">Network & Mobile Systems Lab (NMSL)</a>, <a href="https://www.kaist.ac.kr/en/">KAIST</a>, where I work under the guidance of Professor <a href="https://sites.google.com/site/wewantsj/">Sung-Ju Lee</a>. I received an M.S. degree in Electrical Engineering from <a href="https://www.kaist.ac.kr/en/">KAIST</a> and a B.S. degree in Computer Science from the same institution with <span style="font-weight: bold !important;">Summa Cum Laude</span> and <span style="font-weight: bold !important;">Honor (Winner of the Graduate of the Year)</span>. -->

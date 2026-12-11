@@ -98,6 +98,8 @@ sections:
     content:
       title: News
       username: admin
+      # Number of newest items to show; older ones go under "Show older news". 0 = all.
+      count: 6
   - block: 'github.juiceleee.publication'
     id: publication
     content:
@@ -114,6 +116,9 @@ sections:
     content:
       title: Projects
       username: admin
+      # Hide the list behind a toggle
+      collapsed: true
+      summary: Show course projects from KAIST
   - block: 'github.juiceleee.miscellaneous'
     id: miscellaneous
     content:
