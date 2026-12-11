@@ -21,9 +21,13 @@ marketing:
     description: "Seungjoo Lee's personal website"
     twitter: 'wowchemy'
   analytics:
-    google_analytics: 'G-HDWSL283VC'
+    # Google tag ID. GT-TWT8DPMT forwards to the GA4 stream G-HDWSL283VC
+    # (loading G-HDWSL283VC directly returns 404). Note: a second tag,
+    # G-K2WHB8C8DW, is injected by Netlify (Snippet injection), not by this repo.
+    google_analytics: 'GT-TWT8DPMT'
     baidu_tongji: ''
-    google_tag_manager: 'GT-TWT8DPMT'
+    # Only for Tag Manager containers (GTM-XXXXXX). Leave empty.
+    google_tag_manager: ''
     microsoft_clarity: ''  
   verification:
     google: ''
