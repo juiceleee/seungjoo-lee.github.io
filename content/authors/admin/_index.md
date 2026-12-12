@@ -100,13 +100,13 @@ social:
     link: "mailto:seungjoolee@cmu.edu"
     name: Email
 
-  - icon: fa-twitter
-    icon_pack: fa-brands
+  - icon: x
+    icon_pack: svg
     link: https://twitter.com/seungjoo99
     name: X
 
-  - icon: fa-graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
-    icon_pack: fa-solid
+  - icon: ai-google-scholar
+    icon_pack: ai
     link: https://scholar.google.com/citations?user=OsoaE7UAAAAJ&hl=en&authuser=2
     name: Google Scholar
   # - icon: github
@@ -119,67 +119,67 @@ social:
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
-  - icon: fa-file
-    icon_pack: fa-regular
+  - icon: ai-cv
+    icon_pack: ai
     link: uploads/cv.pdf
     name: CV
 
 
 news:
   - exp: '📄 New preprint on arXiv: <a href="https://arxiv.org/abs/2612.14510">GazeMem</a>'
-    date: Dec 2026 |
+    date: Dec 2026
   - exp: ✈️ Participating ICLR 2026 @ Rio de Janeiro 🇧🇷
-    date: Apr 2026 |
+    date: Apr 2026
   - exp: '📄 New preprint on arXiv: <a href="https://arxiv.org/abs/2604.12949">GlintMarkers</a>'
-    date: Apr 2026 |
+    date: Apr 2026
   - exp: 🎉 Paper accepted at ICLR 2026
-    date: Jan 2026 |
+    date: Jan 2026
   - exp: 🏅 Recognized as a Top Reviewer at NeurIPS 2025 (top 8.02% of 24,429 reviewers)
-    date: Oct 2025 |
+    date: Oct 2025
   - exp: 🎓 Starting my PhD at Carnegie Mellon University
-    date: Aug 2025 |
+    date: Aug 2025
   - exp: ✈️ Participating NeurIPS 2024 @ Vancouver 🇨🇦
-    date: Dec 2024 |
+    date: Dec 2024
   - exp: 🎤 Giving talk about  <a href="https://nmsl.kaist.ac.kr/projects/fl2/">(FL)<sup>2</sup></a> @ Microsoft Research
-    date: Nov 2024 |
+    date: Nov 2024
   - exp: 🎉 Paper accepted at NeurIPS 2024
-    date: Sep 2024 |
+    date: Sep 2024
   - exp: 👨‍💻 Research intern @ Microsoft Research (Mentor - <a href="https://www.cs.utexas.edu/~lili/">Lili Qiu</a>)
-    date: Sep 2024 |
+    date: Sep 2024
   - exp: ✈️ Participating EMNLP 2023 @ Singapore 🇸🇬
-    date: Dec 2023 |
+    date: Dec 2023
   - exp: 🎉 Paper accepted at EMNLP 2023
-    date: Oct 2023 |
+    date: Oct 2023
   - exp: 🎓 Graduated from KAIST with a bachelor's degree in Computer Science with honors
-    date: Aug 2022 |
+    date: Aug 2022
   - exp: 🏅 Honorable Mention Award at ACM CHI 2022
-    date: Mar 2022 |
+    date: Mar 2022
   - exp: 🎉 Paper accepted at ACM CHI 2022
-    date: Nov 2021 |
+    date: Nov 2021
 
 
 paper:
   - name: "Beyond Hearing: Learning Task-agnostic ExG Representations from Earphones via Physiology-informed Tokenization"
     venue: "ICLR 2026"
-    author: Hyungjun Yoon*, <font color="#4765b6"><b>Seungjoo Lee*</b></font>, Yu Wu*, Xiaomeng Chen*, Taiting Lu, Freddy Yifei Liu, Taeckyung Lee, Hyeongheon Cha, Haochen Zhao, Gaoteng Zhao, Sung-Ju Lee, Dongyao Chen, Cecilia Mascolo, Lili Qiu <br> <i>* Equal contribution</i>
+    author: Hyungjun Yoon*, <b>Seungjoo Lee*</b>, Yu Wu*, Xiaomeng Chen*, Taiting Lu, Freddy Yifei Liu, Taeckyung Lee, Hyeongheon Cha, Haochen Zhao, Gaoteng Zhao, Sung-Ju Lee, Dongyao Chen, Cecilia Mascolo, Lili Qiu <br> <i>* Equal contribution</i>
     pdf: https://arxiv.org/abs/2510.20853
     img: uploads/pimt.png
   - name: "(FL)<sup>2</sup>: Overcoming Few Labels in Federated Semi-Supervised Learning"
     venue: "NeurIPS 2024"
-    author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Thanh-Long V. Le, Jaemin Shin, Sung-Ju Lee
+    author: <b>Seungjoo Lee</b>, Thanh-Long V. Le, Jaemin Shin, Sung-Ju Lee
     img: uploads/FLFL.png
     pdf: https://arxiv.org/abs/2410.23227
     website: https://nmsl.kaist.ac.kr/projects/fl2/
     code: https://github.com/seungjoo-ai/FLFL-NeurIPS24
   - name: "FedTherapist: Mental Health Monitoring with User-Generated Linguistic Expressions on Smartphones via Federated Learning"
     venue: "EMNLP 2023"
-    author: Jaemin Shin, Hyungjun Yoon, <font color="#4765b6"><b>Seungjoo Lee</b></font>, Sungjoon Park, Yunxin Liu, Jinho D. Choi, Sung-Ju Lee
+    author: Jaemin Shin, Hyungjun Yoon, <b>Seungjoo Lee</b>, Sungjoon Park, Yunxin Liu, Jinho D. Choi, Sung-Ju Lee
     pdf: https://arxiv.org/abs/2310.16538
     website: https://nmsl.kaist.ac.kr/projects/fedtherapist/
     img: uploads/fedtherapist.png
   - name: "MyDJ: Sensing Food Intakes with an Attachable on Your Eyeglass Frame"
     venue: "CHI 2022"
-    author: Jaemin Shin, <font color="#4765b6"><b>Seungjoo Lee</b></font>, Taesik Gong, Hyungjun Yoon, Hyunchul Roh, Andrea Bianchi, and Sung-Ju Lee
+    author: Jaemin Shin, <b>Seungjoo Lee</b>, Taesik Gong, Hyungjun Yoon, Hyunchul Roh, Andrea Bianchi, and Sung-Ju Lee
     pdf: https://dl.acm.org/doi/abs/10.1145/3491102.3502041
     website: https://nmsl.kaist.ac.kr/projects/mydj/
     video: https://www.youtube.com/watch?v=77XNl39QoEE
@@ -190,24 +190,24 @@ paper:
 demo:
   - name: "CrashSniffer: UWB-Based Anchor-Free Pedestrian Collision Prediction for Personal Mobility Vehicles"
     venue: "MobiSys Workshops (EnvSys) 2025"
-    author: Taeckyung Lee, Juseung Lee, Ryuhaerang Choi, <font color="#4765b6"><b>Seungjoo Lee</b></font>, Hyeongheon Cha, Hyungjun Yoon, Song Min Kim, Sangwook Bak, Sung-Ju Lee
+    author: Taeckyung Lee, Juseung Lee, Ryuhaerang Choi, <b>Seungjoo Lee</b>, Hyeongheon Cha, Hyungjun Yoon, Song Min Kim, Sangwook Bak, Sung-Ju Lee
     pdf: https://dl.acm.org/doi/10.1145/3742460.3742982
     img: uploads/CrashSniffer.png
   - name: "Accurate Eating Detection on a Daily Wearable Necklace"
     venue: "MobiSys 2019 Demo"
-    author: Jaemin Shin, Hyungjun Yoon, <font color="#4765b6"><b>Seungjoo Lee</b></font>, Sungjoon Park, Yunxin Liu, Jinho D. Choi, Sung-Ju Lee
+    author: Jaemin Shin, <b>Seungjoo Lee</b>, Sung-Ju Lee
     pdf: https://dl.acm.org/doi/10.1145/3307334.3328565
     img: uploads/necktural.png
 
 preprint:
   - name: "GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering"
     venue: "arXiv Preprint"
-    author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Ashee B. Bansaal, Mayank Goel, Justin Chan
+    author: <b>Seungjoo Lee</b>, Ashee B. Bansaal, Mayank Goel, Justin Chan
     pdf: https://arxiv.org/abs/2612.14510
     img: uploads/gazemem.png
   - name: "GlintMarkers: Gaze-Anchored Spatial Perception Using Corneal Reflections"
     venue: "arXiv Preprint"
-    author: <font color="#4765b6"><b>Seungjoo Lee</b></font>, Vimal Mollyn, Chris Harrison, Justin Chan, Mayank Goel</i>
+    author: <b>Seungjoo Lee</b>, Vimal Mollyn, Chris Harrison, Justin Chan, Mayank Goel
     pdf: https://arxiv.org/abs/2604.12949
     img: uploads/glintmarkers.png
 
@@ -267,7 +267,7 @@ project:
     
 honor:
   - name: "NeurIPS 2025 Top Reviewer (Top 8.02%)"
-    exp: Recognized among the <font color="#4765b6"><b>top 8.02% of 24,429 reviewers</b></font>
+    exp: Recognized among the <b>top 8.02% of 24,429 reviewers</b>
     org: "NeurIPS"
     date: "Oct 2025"
   - name: "KAIST Breakthroughs"
@@ -276,7 +276,7 @@ honor:
     date: "Spring 2024"
 
   - name: "KAIST 2023 Winner of the Graduate of the Year Award (KAIST Board of Trustee Chairperson's Prize)"
-    exp: <font color="#4765b6"><b>2nd place out of 715 students</b></font>, awarded to top 5 students (0.7%) who demonstrated outstanding performances in various activities as well as in grades. Awarded at the commencement ceremony
+    exp: <b>2nd place out of 715 students</b>, awarded to top 5 students (0.7%) who demonstrated outstanding performances in various activities as well as in grades. Awarded at the commencement ceremony
     org: "KAIST"
     date: "Feb 2023"
   - name: "Summa Cum Laude"
@@ -284,11 +284,11 @@ honor:
     org: "KAIST"
     date: "Sep 2022"
   - name: "Engineering Innovator Award"
-    exp: Awarded to <font color="#4765b6"><b>5 students each semester</b></font>, who showed outstanding performance in extracurricular activities, including academic publications, entrepreneurial activities, exhibitions, and inventions
+    exp: Awarded to <b>5 students each semester</b>, who showed outstanding performance in extracurricular activities, including academic publications, entrepreneurial activities, exhibitions, and inventions
     org: "KAIST college of engineering"
     date: "Sep 2022"
   - name: "Honorable Mention Award"
-    exp: Awarded to <font color="#4765b6"><b>top 5% of all submissions</b></font> in CHI 2022
+    exp: Awarded to <b>top 5% of all submissions</b> in CHI 2022
     org: "ACM SIGCHI"
     date: "Mar 2022"
   - name: "U.S. Army Certificate of Appreciation"
@@ -296,7 +296,7 @@ honor:
     org: "U.S. Army"
     date: "Jul 2021"
   - name: "Dean's List (2 semesters)"
-    exp: Awarded to <font color="#4765b6"><b>top 3% among 2,900+ students</b></font> in College of Engineering
+    exp: Awarded to <b>top 3% among 2,900+ students</b> in College of Engineering
     org: "KAIST"
     date: "Spring 2019, Fall 2019"
   - name: "National excellence scholarship"
@@ -315,12 +315,10 @@ highlight_name: true
 ---
 
 I am a PhD student in the <a href="https://www.cs.cmu.edu/">School of Computer Science</a> at CMU, advised by Prof. <a href="https://hcii.cmu.edu/people/mayank-goel">Mayank Goel</a> and Prof. <a href="https://www.cs.cmu.edu/~justinc3/">Justin Chan</a>. My research focuses on machine learning for healthcare, wearable and mobile sensing, and egocentric vision. I am passionate about building learning systems designed for real-world deployment to improve individual lives.
-{style="text-align: justify;"}
 
 <!-- Previously, I worked as a Research Intern at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research</a>, mentored by <a href="https://www.cs.utexas.edu/~lili/">Lili Qiu</a>. Prior to joining CMU, I was a member of the <a href="https://nmsl.kaist.ac.kr/">Network & Mobile Systems Lab (NMSL)</a>, <a href="https://www.kaist.ac.kr/en/">KAIST</a>, where I work under the guidance of Professor <a href="https://sites.google.com/site/wewantsj/">Sung-Ju Lee</a>. I received an M.S. degree in Electrical Engineering from <a href="https://www.kaist.ac.kr/en/">KAIST</a> and a B.S. degree in Computer Science from the same institution with <span style="font-weight: bold !important;">Summa Cum Laude</span> and <span style="font-weight: bold !important;">Honor (Winner of the Graduate of the Year)</span>. -->
 
 Previously, I was a Research Intern at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/">Microsoft Research</a>, where I was mentored by Prof. <a href="https://www.cs.utexas.edu/~lili/">Lili Qiu</a>. Before joining CMU, I was a member of the <a href="https://nmsl.kaist.ac.kr/">Network & Mobile Systems Lab (NMSL)</a> at <a href="https://www.kaist.ac.kr/en/">KAIST</a>, working under the guidance of Prof. <a href="https://sites.google.com/site/wewantsj/">Sung-Ju Lee</a>. I earned my M.S. in Electrical Engineering from <a href="https://www.kaist.ac.kr/en/">KAIST</a>, and my B.S. in Computer Science from the same institution, graduating <span style="font-weight: bold !important;">Summa Cum Laude</span> and receiving the <span style="font-weight: bold !important;">Honor (Winner of the Graduate of the Year)</span>.
-{style="text-align: justify;"}
 
 <!-- My research interest lies in machine learning for healthcare, mobile sensing, federated learning and large language models. I am passionate about building practical machine learning systems designed for real-world deployment to improve individual lives. Recently, I have been working on advancing Federated Learning (FL) for medical applications and developing wearable health sensing device with EXG signal.
 {style="text-align: justify;"} -->

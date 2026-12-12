@@ -111,19 +111,13 @@ sections:
     content:
       title: Honors
       username: admin
-  - block: 'github.juiceleee.project'
-    id: project
-    content:
-      title: Projects
-      username: admin
-      # Hide the list behind a toggle
-      collapsed: true
-      summary: Show course projects from KAIST
   - block: 'github.juiceleee.miscellaneous'
     id: miscellaneous
     content:
       title: Miscellaneous
       username: admin
+      # Lists the `project` entries from the author page under this toggle
+      projects_summary: Show course projects from KAIST
   # - block: collection
   #   id: posts
   #   content:

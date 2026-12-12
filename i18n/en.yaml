@@ -1,0 +1,4 @@
+# Overrides for Wowchemy's English strings.
+# Shorter footer credit (the theme requires {wowchemy} to stay in the text).
+- id: published_with
+  translation: Built with {wowchemy}

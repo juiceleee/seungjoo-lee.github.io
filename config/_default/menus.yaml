@@ -16,9 +16,6 @@ main:
   - name: Honors
     url: '#honor'
     weight: 40
-  - name: Projects
-    url: '#project'
-    weight: 50
   - name: CV
     url: uploads/cv.pdf
     weight: 60

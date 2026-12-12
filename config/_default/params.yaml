@@ -18,8 +18,9 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: "Seungjoo Lee's personal website"
-    twitter: 'wowchemy'
+    # Shown under the link in Google results and in link previews
+    description: "PhD student at Carnegie Mellon University working on machine learning for healthcare, wearable and mobile sensing, and egocentric vision."
+    twitter: 'seungjoo99'
   analytics:
     # GA4 measurement ID (stream "Homepage", https://seungjoo.com).
     # Previously GT-TWT8DPMT -> G-HDWSL283VC. Note: another tag, G-K2WHB8C8DW,
@@ -42,7 +43,7 @@ header:
     show_logo: true
     show_language: false
     show_day_night: true
-    show_search: true
+    show_search: false
     highlight_active_link: true
 
 # Site footer
