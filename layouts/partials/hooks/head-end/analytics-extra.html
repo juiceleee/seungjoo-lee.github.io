@@ -1,0 +1,9 @@
+{{/* Send page views to extra GA4 properties too. The theme's analytics code (loaded earlier in
+     the head) defines gtag() for `google_analytics`; each extra ID only needs its own config call. */}}
+{{ $ga := site.Params.marketing.analytics }}
+{{ if and hugo.IsProduction $ga.google_analytics $ga.google_analytics_extra }}
+<script>
+  {{ range $ga.google_analytics_extra }}gtag('config', {{ . }});
+  {{ end }}
+</script>
+{{ end }}

@@ -26,6 +26,9 @@ marketing:
     # Previously GT-TWT8DPMT -> G-HDWSL283VC. Note: another tag, G-K2WHB8C8DW,
     # is injected by Netlify (Snippet injection), not by this repo.
     google_analytics: 'G-3SZJDHZJVL'
+    # Extra GA4 measurement IDs that also receive every page view
+    # (added by layouts/partials/hooks/head-end/analytics-extra.html).
+    google_analytics_extra: ['G-3FJ2GHSM07']
     baidu_tongji: ''
     # Only for Tag Manager containers (GTM-XXXXXX). Leave empty.
     google_tag_manager: ''
